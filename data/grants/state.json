@@ -1,6 +1,6 @@
 {
   "grants_gov": {
-    "last_run": "2026-12-30T19:57:30Z"
+    "last_run": "2026-12-31T20:17:28Z"
   },
   "profile_hash": "a872b5bff1c4375305eb2c0314cfa38761bbcce5e1a93c7e44156e4d8825f4a1",
   "prompt_versions": {
@@ -9,7 +9,7 @@
   },
   "sam": {
     "description_fetches": {},
-    "key_rejected_at": "2026-12-30",
+    "key_rejected_at": "2026-12-31",
     "last_posted_to": "2026-12-23",
     "requests": {
       "2026-12-01": 1,
@@ -39,7 +39,8 @@
       "2026-12-27": 1,
       "2026-12-28": 1,
       "2026-12-29": 1,
-      "2026-12-30": 1
+      "2026-12-30": 1,
+      "2026-12-31": 1
     }
   }
 }
